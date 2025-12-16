@@ -1,0 +1,64 @@
+.main{
+    height: 1200px;
+    width: 1200px;
+    padding: 5px;
+    background-color: #064232;
+/* background-image:url(sky.jpg) ;   */
+border: 3px double rgb(9, 20, 9);
+   border-radius: 20px;
+   justify-self: center;
+  
+}
+.AnimeMain{
+   height: 1000px;
+    width: 1100px;
+    padding: 3px;
+    background-color: white;
+    /* background-image: url(sky.jpg); */
+   border: 3px double rgb(45, 5, 5);
+   border-radius: 20px;
+   justify-self: center;  
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: space-evenly;
+   padding-bottom: 10px;
+   padding-top: 20px;
+}
+h1{
+    color: antiquewhite;
+    font-family: cursive;
+    font-size: 50px;
+    justify-self: center;
+   
+}
+h2{
+    justify-self: center;
+}
+img{
+    border-radius: 1px;
+    width: 295px;
+    height: 205px;
+  padding: 4px;
+}
+.childdiv{
+    height: 450px;
+    width: 300px;
+    background-color: hwb(30 51% 6%);
+    border: 2px double rgb(158, 209, 158);
+    border-radius: 10px;
+    padding: 2px;
+    color: black;
+    font-family: cursive;
+}
+@media(max-width:350px)
+{
+  .AnimeMain{
+    flex-direction: column;
+  }
+}
+@media(max-width:350px)
+{
+  .childdiv{
+    flex-direction: column;
+  }
+}
